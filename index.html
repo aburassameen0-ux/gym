@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IronCore Gym</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #0f0f0f;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: url("https://images.unsplash.com/photo-1599058917212-d750089bc07d") center/cover no-repeat;
+            height: 100vh;
+            position: relative;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.7);
+        }
+
+        nav {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 40px;
+        }
+
+        nav h1 {
+            color: #e50914;
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            position: relative;
+            z-index: 2;
+            height: 80%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        section {
+            padding: 60px 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h3 {
+            color: #e50914;
+            margin-bottom: 15px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>IronCore Gym</h1>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <div>
+            <h2>Build Strength. Build Discipline.</h2>
+            <p>Your journey to a stronger body starts here.</p>
+        </div>
+    </div>
+</header>
+
+<section id="about">
+    <h3>About IronCore</h3>
+    <p>
+        IronCore Gym is a modern sports club built for strength, endurance, and mental toughness.
+        Whether you're a beginner or an elite athlete, our facility and coaching help you push limits
+        and achieve real results.
+    </p>
+</section>
+
+<section id="services">
+    <h3>Our Programs</h3>
+    <div class="services">
+        <div class="card">
+            <h4>Weight Training</h4>
+            <p>Professional equipment and programs designed to maximize muscle growth.</p>
+        </div>
+        <div class="card">
+            <h4>Cardio & Conditioning</h4>
+            <p>Improve stamina, burn fat, and increase overall performance.</p>
+        </div>
+        <div class="card">
+            <h4>Personal Training</h4>
+            <p>One-on-one coaching with certified trainers focused on your goals.</p>
+        </div>
+        <div class="card">
+            <h4>Boxing & Functional Training</h4>
+            <p>Build power, agility, and confidence through combat-inspired workouts.</p>
+        </div>
+    </div>
+</section>
+
+<section id="trainers">
+    <h3>Our Trainers</h3>
+    <p>
+        Our certified trainers have years of experience in bodybuilding, strength coaching,
+        and athletic performance.
+    </p>
+</section>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdhKkB4Zv0JYIy4wpLztynENinT85hiTUh9O3nTZcg-Xhaz8w/viewform?embedded=true" width="640" height="895" frameborder="0" marginheight="0" marginwidth="0">בטעינה…</iframe>
+<footer>
+    © 2026 IronCore Gym · Train Hard. Stay Strong.
+</footer>
+
+<!-- JavaScript -->
+<script>
+    // Simple smooth scroll
+    document.querySelectorAll("nav a").forEach(link => {
+        link.addEventListener("click", e => {
+            e.preventDefault();
+            document.querySelector(link.getAttribute("href"))
+                .scrollIntoView({ behavior: "smooth" });
+        });
+    });
+</script>
+
+</body>
+</html>
